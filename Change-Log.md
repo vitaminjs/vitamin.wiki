@@ -1,3 +1,12 @@
+_**0.7.2** - June 15, 2016_
+* Fix: for eager loading, for no parent models, we resolve without loading relationships (Performance)
+* Add `newExistingInstance()` helper method in model class
+* Add default attributes hash to init the model's data
+* Add protection against mass assignment
+* Add the ability to blacklist attributes from `toJSON()`
+* Add `collections` to be used instead of arrays for relations
+* Update README.md
+
 _**0.7.1** - June 12, 2016_
 * Update README.md
 * Rename many-to-many joining table as `pivot` for fluent querying
