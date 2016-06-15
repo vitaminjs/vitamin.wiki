@@ -1,0 +1,1 @@
+To get started, let's define a basic Model using the static method `extend`
