@@ -1,3 +1,11 @@
+_**0.7.3** - June 19, 2016_
+* Fix: `model.get()` which returns `undefined` for falsy values
+* Fix: `attach()` and `detach()` to accept also model collections
+* Add `findMany`, `findOrNew`, `firstOrNew`, `firstOrCreate` Query helpers
+* Add a new life-cycle event: `ready` to add more initialization logic
+* `model.fetch()` accept an array of relations, as first argument, to fetch with
+* Update README.md
+
 _**0.7.2** - June 15, 2016_
 * Fix: for eager loading, for no parent models, we resolve without loading relationships (Performance)
 * Add `newExistingInstance()` helper method in model class
